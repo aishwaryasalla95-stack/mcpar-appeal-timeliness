@@ -1,0 +1,32 @@
+Loaded 177,973 rows x 9 cols; 46 states/territories, 124 programs
+Removed zero-width / non-breaking space characters from 3,474 plan-name cells; trimmed whitespace everywhere
+Duplicate plan x question keys in D1/A.7 sections: 0 (repeating D2 measure blocks are not used)
+Plan-level table: 694 plans (State x Program x Plan)
+Non-numeric tokens set to NaN in numeric fields (token: count): {'nr': 947}
+Plans with no usable appeals_resolved value: 57 (NR/blank) -> kept, flagged has_appeals_data=False
+Appeal outcome breakdowns: 49 blank cells set to 0 where the plan reported >=1 of the 3 breakdowns; plans reporting none of the 3 stay NaN (267 plans)
+appeal_timely_rate: 536 plans usable; 43 plans report more timely appeals than resolved appeals -> rate set NaN (raw kept)
+Plausibility flags: enrollment<=0 1; share>100 1; MLR==0 101 (treated as missing); MLR>120 5 (set NaN); MLR 0-50 1 (kept, flagged)
+payer_family_heuristic is keyword-derived from plan names -> REVIEW before using as a payer group:
+payer_family_heuristic
+Other/Unclassified        460
+UnitedHealthcare           44
+Centene                    43
+Elevance/Anthem            35
+Molina                     30
+Blue Cross/Blue Shield     23
+CVS/Aetna                  21
+Dental carrier             19
+CareSource                  9
+Humana                      7
+Kaiser                      3
+Reporting periods: 48/124 programs are calendar-2024; others vary (fiscal years etc.) -> period_is_cy2024 / period_months added as covariates
+program_type_std (after recoding 'Other, specify'): {'MCO': 81, 'PAHP': 15, 'PIHP': 14, 'PCCM': 12, 'Hybrid/Mixed': 2}
+benefit_category (derived from program name, REVIEW): {'Comprehensive/Medical': 74, 'Behavioral health': 14, 'Dual/Integrated/Special pop.': 13, 'Dental': 12, 'LTSS': 10, 'Pharmacy': 1}
+Parsed std_appeal timeframe flags: {'ok': 85, 'multiple_values_check': 23, 'missing': 12, 'no_match': 4}
+Parsed exp_appeal timeframe flags: {'ok': 100, 'missing': 12, 'converted_from_days_check': 8, 'multiple_values_check': 3, 'no_match': 1}
+Parsed grievance timeframe flags: {'ok': 83, 'multiple_values_check': 26, 'missing': 12, 'no_match': 3}
+State PA timeframes available: standard 9 programs, expedited 7 programs (units assumed days/hours - verify against MCPAR instructions)
+Unmapped states: []
+Merged table: 694 plans; programs unmatched: 0
+analysis_ready_appeals = 536 plans; with >=30 resolved appeals = 433
