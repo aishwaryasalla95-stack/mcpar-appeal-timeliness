@@ -1,0 +1,183 @@
+file,column,type,description,source,non_missing,n_rows
+mcpar_plan_level_clean.csv,plan_id,Identifier,Unique plan label: state abbreviation | program | plan name,"State, program, plan",694,694
+mcpar_plan_level_clean.csv,state,Identifier,State or territory name,MCPAR A.3/State,694,694
+mcpar_plan_level_clean.csv,state_abbr,Identifier,Two-letter state code,Derived,694,694
+mcpar_plan_level_clean.csv,census_region,Group,"U.S. Census region (Northeast, Midwest, South, West)",Derived from state,694,694
+mcpar_plan_level_clean.csv,program,Identifier,Managed care program name as reported,MCPAR Program,694,694
+mcpar_plan_level_clean.csv,program_clean,Identifier,Program name with year/date suffixes removed,Derived,694,694
+mcpar_plan_level_clean.csv,plan_name,Identifier,"Plan name, hidden characters removed",MCPAR A.7,694,694
+mcpar_plan_level_clean.csv,program_type_std,Group,"Program type: MCO, PIHP, PAHP, PCCM, Hybrid/Mixed (free-text ""Other"" recoded)",MCPAR C1.I.3 (+ other text),694,694
+mcpar_plan_level_clean.csv,benefit_category,Group,"Dental, Behavioral health, LTSS, Dual/Integrated, Pharmacy, or Comprehensive/Medical (keyword rules + manual overrides; review before relying on it)",Derived from program name,694,694
+mcpar_plan_level_clean.csv,payer_family_heuristic,Group,"Payer family guessed from plan-name keywords (e.g., UnitedHealthcare, Centene); ""Other/Unclassified"" if no match. Exploratory only",Derived from plan name,694,694
+mcpar_plan_level_clean.csv,parent_org,Group,Parent organization (standardized); reported for few plans,MCPAR D1.I.4,83,694
+mcpar_plan_level_clean.csv,enrollment,Count,Plan enrollment,MCPAR D1.I.1,661,694
+mcpar_plan_level_clean.csv,medicaid_share_pct,Percent,Plan Medicaid enrollment as % of its total,MCPAR D1.I.2,661,694
+mcpar_plan_level_clean.csv,mmc_share_pct,Percent,Share of enrollment in managed care,MCPAR D1.I.3,661,694
+mcpar_plan_level_clean.csv,mlr_pct,Percent,Medical loss ratio as reported (0 = not applicable),MCPAR D1.II.1a,633,694
+mcpar_plan_level_clean.csv,appeals_resolved,Count,Appeals resolved in the period,MCPAR D1.IV.1,637,694
+mcpar_plan_level_clean.csv,appeals_denied,Count,Resolved appeals that upheld the denial,MCPAR D1.IV.1a,427,694
+mcpar_plan_level_clean.csv,appeals_partial_favor,Count,Resolved appeals partially in enrollee's favor,MCPAR D1.IV.1b,427,694
+mcpar_plan_level_clean.csv,appeals_favor,Count,Resolved appeals fully in enrollee's favor,MCPAR D1.IV.1c,427,694
+mcpar_plan_level_clean.csv,appeals_active,Count,Appeals still active at period end,MCPAR D1.IV.2,635,694
+mcpar_plan_level_clean.csv,appeals_ltss_user_filed,Count,Appeals filed by LTSS users,MCPAR D1.IV.3,289,694
+mcpar_plan_level_clean.csv,appeals_timely_standard,Count,Standard appeals resolved within required timeframe,MCPAR D1.IV.5a,637,694
+mcpar_plan_level_clean.csv,appeals_timely_expedited,Count,Expedited appeals resolved within required timeframe,MCPAR D1.IV.5b,633,694
+mcpar_plan_level_clean.csv,appeal_type_preservice_denial,Count,Resolved appeals about denial of pre-service authorization,MCPAR D1.IV.6,606,694
+mcpar_plan_level_clean.csv,appeal_type_reduction_termination,Count,"Resolved appeals about reduction, suspension, or termination of services",MCPAR D1.IV.6,630,694
+mcpar_plan_level_clean.csv,appeal_type_postservice_denial,Count,Resolved appeals about denial of post-service payment,MCPAR D1.IV.6,635,694
+mcpar_plan_level_clean.csv,appeal_type_service_timeliness,Count,Resolved appeals about failure to provide services timely,MCPAR D1.IV.6,634,694
+mcpar_plan_level_clean.csv,appeal_type_untimely_response,Count,Resolved appeals about failure to act within required timeframes (untimely response),MCPAR D1.IV.6,635,694
+mcpar_plan_level_clean.csv,appeal_type_oon_care_denial,Count,Resolved appeals about denial of out-of-network care,MCPAR D1.IV.6,525,694
+mcpar_plan_level_clean.csv,appeal_type_financial_liability,Count,Resolved appeals about denial of financial liability dispute,MCPAR D1.IV.6,634,694
+mcpar_plan_level_clean.csv,sfh_requests,Count,State fair hearing requests,MCPAR D1.IV.8a,635,694
+mcpar_plan_level_clean.csv,sfh_favorable,Count,State fair hearings decided in enrollee's favor,MCPAR D1.IV.8b,635,694
+mcpar_plan_level_clean.csv,sfh_adverse,Count,State fair hearings decided against enrollee,MCPAR D1.IV.8c,636,694
+mcpar_plan_level_clean.csv,sfh_retracted,Count,State fair hearings retracted,MCPAR D1.IV.8d,635,694
+mcpar_plan_level_clean.csv,grievances_resolved,Count,Grievances resolved,MCPAR D1.IV.10,637,694
+mcpar_plan_level_clean.csv,grievances_active,Count,Grievances still active,MCPAR D1.IV.11,637,694
+mcpar_plan_level_clean.csv,grievances_timely,Count,Grievances resolved on time,MCPAR D1.IV.14,636,694
+mcpar_plan_level_clean.csv,grievances_denial_expedited_appeal,Count,Grievances about denial of an expedited appeal,MCPAR D1.IV.16j,571,694
+mcpar_plan_level_clean.csv,pa_std_requests,PA metric,Prior authorization: standard PA requests. Reported by only 2 plans in 2024,MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_exp_requests,PA metric,Prior authorization: expedited PA requests. Reported by only 2 plans in 2024,Derived/MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_total_requests,PA metric,Prior authorization: total PA requests. Reported by only 2 plans in 2024,Derived/MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_std_pct_approved,PA metric,Prior authorization: % standard PA requests approved. Reported by only 2 plans in 2024,MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_std_pct_denied,PA metric,Prior authorization: % standard PA requests denied. Reported by only 2 plans in 2024,MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_std_pct_approved_after_appeal,PA metric,Prior authorization: % standard PA denials approved after appeal. Reported by only 2 plans in 2024,MCPAR D1.XIII,1,694
+mcpar_plan_level_clean.csv,pa_std_avg_days_to_decision,PA metric,"Prior authorization: average days to decision, standard PA. Reported by only 2 plans in 2024",MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_std_median_days_to_decision,PA metric,"Prior authorization: median days to decision, standard PA. Reported by only 2 plans in 2024",MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_exp_pct_approved,PA metric,Prior authorization: % expedited PA requests approved. Reported by only 2 plans in 2024,MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_exp_pct_denied,PA metric,Prior authorization: % expedited PA requests denied. Reported by only 2 plans in 2024,MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_exp_avg_hours_to_decision,PA metric,"Prior authorization: average hours to decision, expedited PA. Reported by only 2 plans in 2024",MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_exp_median_hours_to_decision,PA metric,"Prior authorization: median hours to decision, expedited PA. Reported by only 2 plans in 2024",MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_pct_approved_extended_timeframe,PA metric,Prior authorization: % PA requests approved after an extended timeframe. Reported by only 2 plans in 2024,MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,parent_org_raw,Group,Parent organization as reported,MCPAR D1.I.4,83,694
+mcpar_plan_level_clean.csv,mlr_aggregation_level,Text,Level at which MLR was aggregated,MCPAR D1.II.1b,676,694
+mcpar_plan_level_clean.csv,appeal_svc_inpatient,Count,Resolved appeals for inpatient services,MCPAR D1.IV.7,431,694
+mcpar_plan_level_clean.csv,appeal_svc_outpatient,Count,Resolved appeals for outpatient services,MCPAR D1.IV.7,442,694
+mcpar_plan_level_clean.csv,appeal_svc_ip_behavioral,Count,Resolved appeals for inpatient behavioral health services,MCPAR D1.IV.7,496,694
+mcpar_plan_level_clean.csv,appeal_svc_op_behavioral,Count,Resolved appeals for outpatient behavioral health services,MCPAR D1.IV.7,528,694
+mcpar_plan_level_clean.csv,appeal_svc_rx,Count,Resolved appeals for prescription drug services,MCPAR D1.IV.7,411,694
+mcpar_plan_level_clean.csv,appeal_svc_snf,Count,Resolved appeals for skilled nursing services,MCPAR D1.IV.7,420,694
+mcpar_plan_level_clean.csv,appeal_svc_ltss,Count,Resolved appeals for LTSS services,MCPAR D1.IV.7,288,694
+mcpar_plan_level_clean.csv,appeal_svc_dental,Count,Resolved appeals for dental services,MCPAR D1.IV.7,360,694
+mcpar_plan_level_clean.csv,appeal_svc_nemt,Count,Resolved appeals for non-emergency transportation services,MCPAR D1.IV.7,398,694
+mcpar_plan_level_clean.csv,appeal_svc_dme,Count,Resolved appeals for durable medical equipment services,MCPAR D1.IV.7,56,694
+mcpar_plan_level_clean.csv,appeal_svc_home_health,Count,Resolved appeals for home health services,MCPAR D1.IV.7,56,694
+mcpar_plan_level_clean.csv,appeal_svc_emergency,Count,Resolved appeals for emergency services,MCPAR D1.IV.7,56,694
+mcpar_plan_level_clean.csv,appeal_svc_therapy,Count,Resolved appeals for therapy services,MCPAR D1.IV.7,56,694
+mcpar_plan_level_clean.csv,appeal_svc_other,Count,Resolved appeals for other services,MCPAR D1.IV.7,485,694
+mcpar_plan_level_clean.csv,has_appeals_data,Flag,TRUE if plan reported appeals_resolved,Derived,694,694
+mcpar_plan_level_clean.csv,appeals_outcome_sum,Count,Denied + partial + favorable (blank breakdowns set to 0 only when plan reported at least one),Derived,427,694
+mcpar_plan_level_clean.csv,flag_outcome_sum_gt_resolved,Flag,TRUE if outcome counts exceed resolved appeals,Derived,694,694
+mcpar_plan_level_clean.csv,flag_outcome_sum_lt_resolved,Flag,TRUE if outcome counts are below resolved appeals (may include withdrawn),Derived,694,694
+mcpar_plan_level_clean.csv,flag_zero_appeals,Flag,TRUE if appeals_resolved = 0 (rates undefined),Derived,694,694
+mcpar_plan_level_clean.csv,appeal_denial_rate,Proportion,Denied / resolved appeals; missing if outcome counts exceed resolved,Derived,359,694
+mcpar_plan_level_clean.csv,appeal_partial_rate,Proportion,Partially favorable / resolved appeals,Derived,359,694
+mcpar_plan_level_clean.csv,appeal_favor_rate,Proportion,Fully favorable / resolved appeals,Derived,359,694
+mcpar_plan_level_clean.csv,appeal_overturn_rate,Proportion,(Partial + favorable) / resolved appeals,Derived,359,694
+mcpar_plan_level_clean.csv,appeals_timely_total,Count,Timely standard + timely expedited,Derived,637,694
+mcpar_plan_level_clean.csv,flag_timely_gt_resolved,Flag,TRUE if timely appeals exceed resolved appeals (impossible),Derived,694,694
+mcpar_plan_level_clean.csv,appeal_timely_rate,Proportion,On-time share = timely appeals / resolved appeals; missing if impossible (>1) or no appeals,Derived,536,694
+mcpar_plan_level_clean.csv,appeal_timely_rate_raw,Proportion,On-time share before removing impossible values,Derived,579,694
+mcpar_plan_level_clean.csv,appeal_untimely_rate,Proportion,Late-appeal share = 1 - on-time share (regression outcome),Derived,536,694
+mcpar_plan_level_clean.csv,expedited_share_of_timely,Proportion,Timely expedited / (timely standard + timely expedited),Derived,570,694
+mcpar_plan_level_clean.csv,appeals_per_1000_enrollees,Rate,"Resolved appeals per 1,000 enrollees",Derived,634,694
+mcpar_plan_level_clean.csv,low_appeal_volume,Flag,TRUE if fewer than 30 resolved appeals,Derived,694,694
+mcpar_plan_level_clean.csv,grievance_timely_rate,Proportion,Timely / resolved grievances,Derived,595,694
+mcpar_plan_level_clean.csv,grievances_per_1000_enrollees,Rate,"Resolved grievances per 1,000 enrollees",Derived,634,694
+mcpar_plan_level_clean.csv,sfh_per_100_appeals,Rate,State fair hearing requests per 100 resolved appeals,Derived,576,694
+mcpar_plan_level_clean.csv,log_enrollment,Number,Natural log of enrollment,Derived,660,694
+mcpar_plan_level_clean.csv,appeal_type_total,Count,Sum of appeals by type,Derived,635,694
+mcpar_plan_level_clean.csv,share_appeals_preservice_denial,Proportion,Share of typed appeals about denial of pre-service authorization,Derived,544,694
+mcpar_plan_level_clean.csv,share_appeals_reduction_termination,Proportion,"Share of typed appeals about reduction, suspension, or termination of services",Derived,567,694
+mcpar_plan_level_clean.csv,share_appeals_postservice_denial,Proportion,Share of typed appeals about denial of post-service payment,Derived,571,694
+mcpar_plan_level_clean.csv,pa_std_denial_rate,PA metric,Prior authorization: standard PA denial rate (proportion). Reported by only 2 plans in 2024,Derived/MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,pa_exp_share_of_requests,PA metric,Prior authorization: expedited share of PA requests. Reported by only 2 plans in 2024,Derived/MCPAR D1.XIII,2,694
+mcpar_plan_level_clean.csv,flag_enrollment_nonpositive,Flag,TRUE if enrollment <= 0,Derived,694,694
+mcpar_plan_level_clean.csv,flag_share_gt_100,Flag,TRUE if a reported share exceeds 100%,Derived,694,694
+mcpar_plan_level_clean.csv,flag_mlr_zero,Flag,TRUE if MLR = 0 (treated as missing),Derived,694,694
+mcpar_plan_level_clean.csv,flag_mlr_extreme,Flag,TRUE if MLR > 120 (set to missing),Derived,694,694
+mcpar_plan_level_clean.csv,flag_mlr_low,Flag,"TRUE if 0 < MLR < 50 (kept, flagged)",Derived,694,694
+mcpar_plan_level_clean.csv,mlr_pct_clean,Percent,MLR with 0 and values >120 set to missing,Derived,527,694
+mcpar_plan_level_clean.csv,program_type_raw,Group,Program type exactly as reported,MCPAR C1.I.3,694,694
+mcpar_plan_level_clean.csv,program_enrollment,Count,Program enrollment,MCPAR C1.I.5,694,694
+mcpar_plan_level_clean.csv,state_medicaid_enrollment,Count,State total Medicaid enrollment,MCPAR B.I.1,694,694
+mcpar_plan_level_clean.csv,state_mmc_enrollment,Count,State Medicaid managed care enrollment,MCPAR B.I.2,694,694
+mcpar_plan_level_clean.csv,state_mmc_penetration,Proportion,State managed care enrollment / total Medicaid enrollment,Derived,694,694
+mcpar_plan_level_clean.csv,period_start,Date,Reporting period start,MCPAR A.5a,694,694
+mcpar_plan_level_clean.csv,period_end,Date,Reporting period end,MCPAR A.5b,694,694
+mcpar_plan_level_clean.csv,period_months,Number,Length of reporting period in months,Derived,694,694
+mcpar_plan_level_clean.csv,period_is_cy2024,Flag,TRUE if period is exactly calendar 2024,Derived,694,694
+mcpar_plan_level_clean.csv,state_std_appeal_days,Number,"State-required standard appeal deadline in days, parsed from free text",MCPAR C1.IV.2 (parsed),650,694
+mcpar_plan_level_clean.csv,std_appeal_parse_flag,Text,ok / multiple_values_check / no_match / missing (review non-ok),Derived,694,694
+mcpar_plan_level_clean.csv,state_exp_appeal_hours,Number,"State-required expedited appeal deadline in hours, parsed from free text",MCPAR C1.IV.3 (parsed),668,694
+mcpar_plan_level_clean.csv,exp_appeal_parse_flag,Text,ok / converted_from_days_check / multiple_values_check / no_match / missing,Derived,694,694
+mcpar_plan_level_clean.csv,state_grievance_days,Number,"State-required grievance deadline in days, parsed from free text",MCPAR C1.IV.4 (parsed),642,694
+mcpar_plan_level_clean.csv,grievance_parse_flag,Text,Parse quality flag for grievance deadline,Derived,694,694
+mcpar_plan_level_clean.csv,state_sets_std_pa_timeframe,Text,Whether state sets a standard PA timeframe (Yes/No),MCPAR B.XIII.1,86,694
+mcpar_plan_level_clean.csv,state_sets_exp_pa_timeframe,Text,Whether state sets an expedited PA timeframe (Yes/No),MCPAR B.XIII.2,86,694
+mcpar_plan_level_clean.csv,state_pa_std_days,Number,State standard PA timeframe (days assumed; verify units),MCPAR B.XIII.1.other,38,694
+mcpar_plan_level_clean.csv,state_pa_exp_hours,Number,State expedited PA timeframe (hours assumed; verify units),MCPAR B.XIII.2.other,35,694
+mcpar_plan_level_clean.csv,analysis_ready_appeals,Flag,TRUE if plan has valid on-time rate and enrollment (536 plans),Derived,694,694
+mcpar_plan_level_clean.csv,analysis_ready_appeals_vol30,Flag,"TRUE if analysis_ready AND >=30 resolved appeals (primary sample, 433 plans)",Derived,694,694
+mcpar_program_level_clean.csv,state,Identifier,State or territory name,MCPAR A.3/State,124,124
+mcpar_program_level_clean.csv,program,Identifier,Managed care program name as reported,MCPAR Program,124,124
+mcpar_program_level_clean.csv,program_clean,Identifier,Program name with year/date suffixes removed,Derived,124,124
+mcpar_program_level_clean.csv,state_abbr,Identifier,Two-letter state code,Derived,124,124
+mcpar_program_level_clean.csv,census_region,Group,"U.S. Census region (Northeast, Midwest, South, West)",Derived from state,124,124
+mcpar_program_level_clean.csv,program_type_raw,Group,Program type exactly as reported,MCPAR C1.I.3,124,124
+mcpar_program_level_clean.csv,program_type_std,Group,"Program type: MCO, PIHP, PAHP, PCCM, Hybrid/Mixed (free-text ""Other"" recoded)",MCPAR C1.I.3 (+ other text),124,124
+mcpar_program_level_clean.csv,benefit_category,Group,"Dental, Behavioral health, LTSS, Dual/Integrated, Pharmacy, or Comprehensive/Medical (keyword rules + manual overrides; review before relying on it)",Derived from program name,124,124
+mcpar_program_level_clean.csv,program_enrollment,Count,Program enrollment,MCPAR C1.I.5,124,124
+mcpar_program_level_clean.csv,state_medicaid_enrollment,Count,State total Medicaid enrollment,MCPAR B.I.1,124,124
+mcpar_program_level_clean.csv,state_mmc_enrollment,Count,State Medicaid managed care enrollment,MCPAR B.I.2,124,124
+mcpar_program_level_clean.csv,state_mmc_penetration,Proportion,State managed care enrollment / total Medicaid enrollment,Derived,124,124
+mcpar_program_level_clean.csv,period_start,Date,Reporting period start,MCPAR A.5a,124,124
+mcpar_program_level_clean.csv,period_end,Date,Reporting period end,MCPAR A.5b,124,124
+mcpar_program_level_clean.csv,period_months,Number,Length of reporting period in months,Derived,124,124
+mcpar_program_level_clean.csv,period_is_cy2024,Flag,TRUE if period is exactly calendar 2024,Derived,124,124
+mcpar_program_level_clean.csv,state_std_appeal_days,Number,"State-required standard appeal deadline in days, parsed from free text",MCPAR C1.IV.2 (parsed),108,124
+mcpar_program_level_clean.csv,std_appeal_parse_flag,Text,ok / multiple_values_check / no_match / missing (review non-ok),Derived,124,124
+mcpar_program_level_clean.csv,state_exp_appeal_hours,Number,"State-required expedited appeal deadline in hours, parsed from free text",MCPAR C1.IV.3 (parsed),111,124
+mcpar_program_level_clean.csv,exp_appeal_parse_flag,Text,ok / converted_from_days_check / multiple_values_check / no_match / missing,Derived,124,124
+mcpar_program_level_clean.csv,state_grievance_days,Number,"State-required grievance deadline in days, parsed from free text",MCPAR C1.IV.4 (parsed),109,124
+mcpar_program_level_clean.csv,grievance_parse_flag,Text,Parse quality flag for grievance deadline,Derived,124,124
+mcpar_program_level_clean.csv,state_sets_std_pa_timeframe,Text,Whether state sets a standard PA timeframe (Yes/No),MCPAR B.XIII.1,15,124
+mcpar_program_level_clean.csv,state_sets_exp_pa_timeframe,Text,Whether state sets an expedited PA timeframe (Yes/No),MCPAR B.XIII.2,15,124
+mcpar_program_level_clean.csv,state_pa_std_days,Number,State standard PA timeframe (days assumed; verify units),MCPAR B.XIII.1.other,9,124
+mcpar_program_level_clean.csv,state_pa_exp_hours,Number,State expedited PA timeframe (hours assumed; verify units),MCPAR B.XIII.2.other,7,124
+mcpar_program_level_clean.csv,std_appeal_def_text,Text,Original free text defining the standard appeal timeframe,MCPAR C1.IV.2,112,124
+mcpar_program_level_clean.csv,exp_appeal_def_text,Text,Original free text defining the expedited appeal timeframe,MCPAR C1.IV.3,112,124
+analysis_sample_433_plans.csv,plan_id,Identifier,Unique plan label: state abbreviation | program | plan name,"State, program, plan",433,433
+analysis_sample_433_plans.csv,state,Identifier,State or territory name,MCPAR A.3/State,433,433
+analysis_sample_433_plans.csv,state_abbr,Identifier,Two-letter state code,Derived,433,433
+analysis_sample_433_plans.csv,census_region,Group,"U.S. Census region (Northeast, Midwest, South, West)",Derived from state,433,433
+analysis_sample_433_plans.csv,program,Identifier,Managed care program name as reported,MCPAR Program,433,433
+analysis_sample_433_plans.csv,plan_name,Identifier,"Plan name, hidden characters removed",MCPAR A.7,433,433
+analysis_sample_433_plans.csv,program_type_std,Group,"Program type: MCO, PIHP, PAHP, PCCM, Hybrid/Mixed (free-text ""Other"" recoded)",MCPAR C1.I.3 (+ other text),433,433
+analysis_sample_433_plans.csv,program_type_grp,Group,Program type used in tests: PCCM and Hybrid/Mixed combined as PCCM/Hybrid,Derived,433,433
+analysis_sample_433_plans.csv,benefit_category,Group,"Dental, Behavioral health, LTSS, Dual/Integrated, Pharmacy, or Comprehensive/Medical (keyword rules + manual overrides; review before relying on it)",Derived from program name,433,433
+analysis_sample_433_plans.csv,payer_family_heuristic,Group,"Payer family guessed from plan-name keywords (e.g., UnitedHealthcare, Centene); ""Other/Unclassified"" if no match. Exploratory only",Derived from plan name,433,433
+analysis_sample_433_plans.csv,enrollment,Count,Plan enrollment,MCPAR D1.I.1,433,433
+analysis_sample_433_plans.csv,appeals_resolved,Count,Appeals resolved in the period,MCPAR D1.IV.1,433,433
+analysis_sample_433_plans.csv,appeals_denied,Count,Resolved appeals that upheld the denial,MCPAR D1.IV.1a,357,433
+analysis_sample_433_plans.csv,appeals_partial_favor,Count,Resolved appeals partially in enrollee's favor,MCPAR D1.IV.1b,357,433
+analysis_sample_433_plans.csv,appeals_favor,Count,Resolved appeals fully in enrollee's favor,MCPAR D1.IV.1c,357,433
+analysis_sample_433_plans.csv,appeals_timely_standard,Count,Standard appeals resolved within required timeframe,MCPAR D1.IV.5a,433,433
+analysis_sample_433_plans.csv,appeals_timely_expedited,Count,Expedited appeals resolved within required timeframe,MCPAR D1.IV.5b,431,433
+analysis_sample_433_plans.csv,appeals_timely_total,Count,Timely standard + timely expedited,Derived,433,433
+analysis_sample_433_plans.csv,appeal_timely_rate,Proportion,On-time share = timely appeals / resolved appeals; missing if impossible (>1) or no appeals,Derived,433,433
+analysis_sample_433_plans.csv,appeal_untimely_rate,Proportion,Late-appeal share = 1 - on-time share (regression outcome),Derived,433,433
+analysis_sample_433_plans.csv,appeal_denial_rate,Proportion,Denied / resolved appeals; missing if outcome counts exceed resolved,Derived,306,433
+analysis_sample_433_plans.csv,appeal_overturn_rate,Proportion,(Partial + favorable) / resolved appeals,Derived,306,433
+analysis_sample_433_plans.csv,expedited_share_of_timely,Proportion,Timely expedited / (timely standard + timely expedited),Derived,430,433
+analysis_sample_433_plans.csv,appeals_per_1000_enrollees,Rate,"Resolved appeals per 1,000 enrollees",Derived,433,433
+analysis_sample_433_plans.csv,log_appeals_per_1000,Number,"log(1 + appeals per 1,000 enrollees); used in models",Derived,433,433
+analysis_sample_433_plans.csv,log_enrollment,Number,Natural log of enrollment,Derived,433,433
+analysis_sample_433_plans.csv,mlr_pct_clean,Percent,MLR with 0 and values >120 set to missing,Derived,388,433
+analysis_sample_433_plans.csv,state_mmc_penetration,Proportion,State managed care enrollment / total Medicaid enrollment,Derived,433,433
+analysis_sample_433_plans.csv,period_months,Number,Length of reporting period in months,Derived,433,433
+analysis_sample_433_plans.csv,state_std_appeal_days,Number,"State-required standard appeal deadline in days, parsed from free text",MCPAR C1.IV.2 (parsed),413,433
+analysis_sample_433_plans.csv,state_exp_appeal_hours,Number,"State-required expedited appeal deadline in hours, parsed from free text",MCPAR C1.IV.3 (parsed),426,433
+analysis_sample_433_plans.csv,in_regression_model1_and3,Flag,TRUE if plan is in regression Models 1 and 3 (n = 377),Derived,433,433
+analysis_sample_433_plans.csv,in_regression_model2,Flag,TRUE if plan is in regression Model 2 (n = 288),Derived,433,433
