@@ -1,0 +1,16 @@
+sample,analysis,n,stat,p_value,effect
+All states,KW by program_type_grp,433,H=22.968,4.1e-05,eps2=0.047
+All states,KW by census_region,433,H=22.037,6.41e-05,eps2=0.044
+All states,Frac. logit Model 1: log_appeals_per_1000,377,OR=1.73 (1.13-2.65),0.0137,38 states
+All states,Frac. logit Model 2: log_appeals_per_1000,288,OR=1.54 (1.13-2.11),0.00835,31 states
+All states,Frac. logit Model 2: appeal_denial_rate,288,OR=0.48 (0.29-0.82),0.00853,31 states
+Excl. Pennsylvania,KW by program_type_grp,404,H=20.568,0.000129,eps2=0.044
+Excl. Pennsylvania,KW by census_region,404,H=8.927,0.0303,eps2=0.015
+Excl. Pennsylvania,Frac. logit Model 1: log_appeals_per_1000,374,OR=1.77 (1.15-2.71),0.0107,37 states
+Excl. Pennsylvania,Frac. logit Model 2: log_appeals_per_1000,288,OR=1.54 (1.13-2.11),0.00835,31 states
+Excl. Pennsylvania,Frac. logit Model 2: appeal_denial_rate,288,OR=0.48 (0.29-0.82),0.00853,31 states
+Excl. Pennsylvania & Kentucky,KW by program_type_grp,399,H=20.069,0.000164,eps2=0.043
+Excl. Pennsylvania & Kentucky,KW by census_region,399,H=8.784,0.0323,eps2=0.015
+Excl. Pennsylvania & Kentucky,Frac. logit Model 1: log_appeals_per_1000,369,OR=1.69 (0.93-3.07),0.0844,36 states
+Excl. Pennsylvania & Kentucky,Frac. logit Model 2: log_appeals_per_1000,283,OR=1.61 (1.00-2.60),0.0493,30 states
+Excl. Pennsylvania & Kentucky,Frac. logit Model 2: appeal_denial_rate,283,OR=0.54 (0.31-0.93),0.0289,30 states

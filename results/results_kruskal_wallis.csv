@@ -1,0 +1,17 @@
+outcome,group_var,n,k_groups,H,df,p_value,epsilon_sq,p_holm_within_outcome
+appeal_timely_rate,program_type_grp,433,4,22.968,3,4.101e-05,0.047,0.00016404897197584535
+appeal_timely_rate,benefit_category,432,5,12.529,4,0.01382,0.02,0.013822068866511043
+appeal_timely_rate,payer_family_heuristic,431,10,29.463,9,0.0005412,0.049,0.0010823902187859016
+appeal_timely_rate,census_region,433,4,22.037,3,6.408e-05,0.044,0.00019224676703740348
+appeal_denial_rate,program_type_grp,302,3,7.539,2,0.02307,0.019,0.02306746494694076
+appeal_denial_rate,benefit_category,305,5,32.156,4,1.778e-06,0.094,7.110929409717098e-06
+appeal_denial_rate,payer_family_heuristic,304,10,30.677,9,0.0003363,0.074,0.0006725074876450341
+appeal_denial_rate,census_region,306,4,26.739,3,6.678e-06,0.079,2.0034800479235494e-05
+expedited_share_of_timely,program_type_grp,430,4,35.979,3,7.565e-08,0.077,2.26944877083496e-07
+expedited_share_of_timely,benefit_category,429,5,20.377,4,0.0004207,0.039,0.0005099560955952944
+expedited_share_of_timely,payer_family_heuristic,428,10,31.377,9,0.000255,0.054,0.0005099560955952944
+expedited_share_of_timely,census_region,430,4,48.077,3,2.05e-10,0.106,8.201761883778074e-10
+log_appeals_per_1000,program_type_grp,433,4,44.268,3,1.324e-09,0.096,2.6475860261580677e-09
+log_appeals_per_1000,benefit_category,432,5,184.436,4,8.311e-39,0.423,3.3245936962103056e-38
+log_appeals_per_1000,payer_family_heuristic,431,10,35.085,9,5.757e-05,0.062,5.756638548566001e-05
+log_appeals_per_1000,census_region,433,4,56.567,3,3.179e-12,0.125,9.537807072853891e-12

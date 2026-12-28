@@ -1,0 +1,68 @@
+group_var,group_a,group_b,p_raw,p_holm
+program_type_grp,MCO,PAHP,0.0002497669773293677,0.0014986018639762063
+program_type_grp,MCO,PCCM/Hybrid,0.014303997208580181,0.07151998604290091
+program_type_grp,MCO,PIHP,0.021136029628747496,0.08454411851498998
+program_type_grp,PAHP,PCCM/Hybrid,0.9335501995048573,0.9335501995048573
+program_type_grp,PAHP,PIHP,0.2368173410399882,0.7104520231199646
+program_type_grp,PCCM/Hybrid,PIHP,0.35602898523816096,0.7120579704763219
+benefit_category,Behavioral health,Comprehensive/Medical,0.1419065674379127,0.8514394046274761
+benefit_category,Behavioral health,Dental,0.09766418548441838,0.6836492983909287
+benefit_category,Behavioral health,Dual/Integrated/Special pop.,0.3985812071930649,1.0
+benefit_category,Behavioral health,LTSS,0.5409781675657693,1.0
+benefit_category,Comprehensive/Medical,Dental,0.0010730451298242175,0.010730451298242174
+benefit_category,Comprehensive/Medical,Dual/Integrated/Special pop.,0.8749536558682081,1.0
+benefit_category,Comprehensive/Medical,LTSS,0.3723498745382342,1.0
+benefit_category,Dental,Dual/Integrated/Special pop.,0.005830927792811323,0.05247835013530191
+benefit_category,Dental,LTSS,0.012904671521234,0.103237372169872
+benefit_category,Dual/Integrated/Special pop.,LTSS,0.5543751252572937,1.0
+payer_family_heuristic,Blue Cross/Blue Shield,CVS/Aetna,0.0342944307475981,0.9945384916803449
+payer_family_heuristic,Blue Cross/Blue Shield,CareSource,0.36338140680458697,1.0
+payer_family_heuristic,Blue Cross/Blue Shield,Centene,0.5756190746051013,1.0
+payer_family_heuristic,Blue Cross/Blue Shield,Dental carrier,0.013216558010805547,0.46257953037819416
+payer_family_heuristic,Blue Cross/Blue Shield,Elevance/Anthem,0.6545016369870522,1.0
+payer_family_heuristic,Blue Cross/Blue Shield,Humana,0.1813279096609296,1.0
+payer_family_heuristic,Blue Cross/Blue Shield,Molina,0.7196506262045286,1.0
+payer_family_heuristic,Blue Cross/Blue Shield,Other/Unclassified,0.7218581823631918,1.0
+payer_family_heuristic,Blue Cross/Blue Shield,UnitedHealthcare,0.13296480534029667,1.0
+payer_family_heuristic,CVS/Aetna,CareSource,0.014873652641703414,0.5057041898179161
+payer_family_heuristic,CVS/Aetna,Centene,0.026074578456643807,0.8289389822394205
+payer_family_heuristic,CVS/Aetna,Dental carrier,0.7718921931128455,1.0
+payer_family_heuristic,CVS/Aetna,Elevance/Anthem,0.0026857516454277123,0.11011581746253621
+payer_family_heuristic,CVS/Aetna,Humana,0.007177947695985992,0.2727620124474677
+payer_family_heuristic,CVS/Aetna,Molina,0.05372156796654648,1.0
+payer_family_heuristic,CVS/Aetna,Other/Unclassified,0.004087733346320338,0.16350933385281352
+payer_family_heuristic,CVS/Aetna,UnitedHealthcare,0.00021525041687924258,0.009607900559942232
+payer_family_heuristic,CareSource,Centene,0.1458322744502161,1.0
+payer_family_heuristic,CareSource,Dental carrier,0.00795534394843345,0.29434772609203763
+payer_family_heuristic,CareSource,Elevance/Anthem,0.48607588683408864,1.0
+payer_family_heuristic,CareSource,Humana,0.5648708373596065,1.0
+payer_family_heuristic,CareSource,Molina,0.28382697694871006,1.0
+payer_family_heuristic,CareSource,Other/Unclassified,0.49250481595020246,1.0
+payer_family_heuristic,CareSource,UnitedHealthcare,1.0,1.0
+payer_family_heuristic,Centene,Dental carrier,0.02127300597067421,0.7020091970322488
+payer_family_heuristic,Centene,Elevance/Anthem,0.17972458388448276,1.0
+payer_family_heuristic,Centene,Humana,0.02590434319498189,0.8289389822394205
+payer_family_heuristic,Centene,Molina,0.8430921750348773,1.0
+payer_family_heuristic,Centene,Other/Unclassified,0.1944036441714989,1.0
+payer_family_heuristic,Centene,UnitedHealthcare,0.012532982435710082,0.45118736768556295
+payer_family_heuristic,Dental carrier,Elevance/Anthem,0.0010526511768606279,0.045264000605006995
+payer_family_heuristic,Dental carrier,Humana,0.005181890601901798,0.20209373347417012
+payer_family_heuristic,Dental carrier,Molina,0.032830012125790876,0.9849003637737263
+payer_family_heuristic,Dental carrier,Other/Unclassified,0.0017420571377679325,0.07316639978625317
+payer_family_heuristic,Dental carrier,UnitedHealthcare,0.0002135089013320496,0.009607900559942232
+payer_family_heuristic,Elevance/Anthem,Humana,0.11492590751384475,1.0
+payer_family_heuristic,Elevance/Anthem,Molina,0.4219552053142531,1.0
+payer_family_heuristic,Elevance/Anthem,Other/Unclassified,0.9215842631879756,1.0
+payer_family_heuristic,Elevance/Anthem,UnitedHealthcare,0.11807841158387503,1.0
+payer_family_heuristic,Humana,Molina,0.08970490613809105,1.0
+payer_family_heuristic,Humana,Other/Unclassified,0.18042384317365856,1.0
+payer_family_heuristic,Humana,UnitedHealthcare,0.3230379562055843,1.0
+payer_family_heuristic,Molina,Other/Unclassified,0.3829612706871034,1.0
+payer_family_heuristic,Molina,UnitedHealthcare,0.04770418986390846,1.0
+payer_family_heuristic,Other/Unclassified,UnitedHealthcare,0.09514338527575267,1.0
+census_region,Midwest,Northeast,6.952667895341991e-06,4.171600737205195e-05
+census_region,Midwest,South,0.02048447391533877,0.08154579227377452
+census_region,Midwest,West,0.02038644806844363,0.08154579227377452
+census_region,Northeast,South,0.0028552346255633276,0.014276173127816639
+census_region,Northeast,West,0.07829039476631772,0.15658078953263543
+census_region,South,West,0.5355326263923663,0.5355326263923663
